@@ -68,6 +68,29 @@ export default function HomePage() {
             ))}
           </div>
         </section>
+        <section aria-labelledby="home-related-tools">
+          <h2 id="home-related-tools" className="text-xl font-bold mb-3">
+            Herramientas relacionadas para elegir coche
+          </h2>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <a href="/es/puntos-recarga" className="link-card">
+              <span className="link-card-name">Mapa de puntos de recarga en España</span>
+              <span className="link-card-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="/es/renting-vs-compra" className="link-card">
+              <span className="link-card-name">Calculadora de renting vs compra</span>
+              <span className="link-card-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="/es/zbe" className="link-card">
+              <span className="link-card-name">Zonas de Bajas Emisiones y etiqueta DGT</span>
+              <span className="link-card-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="/es/gasolineras" className="link-card">
+              <span className="link-card-name">Precios de gasolineras hoy</span>
+              <span className="link-card-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </section>
         <DataSources summary={summary} chargingUpdatedAt={charging.updatedAt} />
         <AdSlot />
       </div>
