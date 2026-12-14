@@ -44,7 +44,7 @@ export const MIN_STATIONS_FOR_AVERAGE = 10;
 
 const FUEL_SOURCE = 'Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO)';
 const FUEL_SOURCE_URL =
-  'https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/';
+  'https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/';
 const THOUSANDTHS_PER_EURO = 1000;
 const SPANISH_LOCALE = 'es';
 const PAGE_SLUG_NAME_SEPARATOR = '/';
